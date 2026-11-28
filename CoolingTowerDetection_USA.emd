@@ -1,0 +1,61 @@
+{
+    "ModelParameters": {
+        "pointrend": false,
+        "backbone": "resnet50",
+        "backend": "pytorch"
+    },
+    "Framework": "arcgis.learn.models._inferencing",
+    "ModelConfiguration": "_maskrcnn_inferencing",
+    "InferenceFunction": "ArcGISInstanceDetector.py",
+    "ModelType": "InstanceDetection",
+    "MaskRCNNkwargs": {},
+    "ExtractBands": [
+        0,
+        1,
+        2
+    ],
+    "SupportsVariableTileSize": true,
+    "Classes": [
+        {
+            "Value": 1,
+            "Name": "cooling_tower",
+            "Color": [
+                219,
+                60,
+                135
+            ]
+        }
+    ],
+    "ModelFormat": "NCHW",
+    "MinCellSize": {
+        "x": 0.15,
+        "y": 0.15,
+        "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+        }
+    },
+    "MaxCellSize": {
+        "x": 0.15,
+        "y": 0.15,
+        "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+        }
+    },
+    "ArcGISLearnVersion": "2.3.0",
+    "monitored_valid_loss": 0.5689623951911926,
+    "ModelFile": "CoolingTowerDetection_USA.pth",
+    "ImageHeight": 400,
+    "ImageWidth": 400,
+    "ImageSpaceUsed": "MAP_SPACE",
+    "LearningRate": "slice('2.2909e-05', '2.2909e-04', None)",
+    "ModelName": "MaskRCNN",
+    "backend": "pytorch",
+    "average_precision_score": {
+        "cooling_tower": 0.7233239174665556
+    },
+    "resize_to": 400,
+    "IsMultispectral": false,
+    "Version": "2023.11.30"
+}
