@@ -1,4 +1,4 @@
-# Cooling Tower Detection — USA
+# Airvent Image Detection
 
 A pretrained ArcGIS instance-segmentation model for detecting cooling towers in aerial imagery. The model returns polygon features with a `cooling_tower` and or airvents class label and confidence score.
 
